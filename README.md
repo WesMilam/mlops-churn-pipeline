@@ -7,34 +7,38 @@ The system includes model training with Scikit-learn and experiment tracking via
 The technology stack is Python 3.10, Scikit-learn, Pandas, NumPy, FastAPI, Uvicorn, MLflow, Joblib, Docker, GitHub Actions, Streamlit, and Railway cloud hosting; together these provide reproducibility, automation, and deployment agility in a single, maintainable predictive application.
 
 To run locally:
+
+```bash
 git clone https://github.com/YOUR_USERNAME/mlops-churn-pipeline.git
 cd mlops-churn-pipeline
 conda create -n mlops-churn python=3.10
 conda activate mlops-churn
 pip install -r requirements.txt
 uvicorn api.main:app --reload
+Open http://localhost:8000/docs to view the interactive API documentation.
+To launch the Streamlit dashboard:
 
-cpp
+bash
 Copy code
-Open http://localhost:8000/docs to view the interactive API documentation. To launch the Streamlit dashboard:
 streamlit run app.py
-
-less
-Copy code
 Visit http://localhost:8501 to interact with the frontend.
 
-A live demo of the deployed API is available at https://mlops-churn-pipeline-production.up.railway.app/docs and the Streamlit frontend can be run locally or deployed to Streamlit Cloud for demonstrations.
+A live demo of the deployed API is available at https://mlops-churn-pipeline-production.up.railway.app/docs, and the Streamlit frontend can be run locally or deployed to Streamlit Cloud for demonstrations.
 
 Every push to main triggers GitHub Actions for automated linting, testing, and deployment; the pipeline verifies API health, validates the /predict route, and continuously deploys to Railway. You can display CI status with:
-![CI](https://github.com/YOUR_USERNAME/mlops-churn-pipeline/actions/workflows/deploy.yml/badge.svg)
+
+
 
 The repository layout is organized for clarity and quick navigation:
+
+bash
+Copy code
 ├── api/
-│ ├── main.py
-│ └── init.py
+│   ├── main.py
+│   └── __init__.py
 ├── tests/
-│ ├── test_api.py
-│ └── test_predict.py
+│   ├── test_api.py
+│   └── test_predict.py
 ├── model.joblib
 ├── features.joblib
 ├── app.py
@@ -42,8 +46,4 @@ The repository layout is organized for clarity and quick navigation:
 ├── requirements.txt
 ├── .github/workflows/deploy.yml
 └── README.md
-
-kotlin
-Copy code
-
-Built by @DrWesMilam as part of a professional MLOps portfolio demonstrating scalable, modular, and producti
+Built by @DrWesMilam as part of a professional MLOps portfolio demonstrating scalable, modular, and production-ready machine learning pipelines.
