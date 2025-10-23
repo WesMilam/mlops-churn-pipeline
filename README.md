@@ -8,31 +8,28 @@ The technology stack is Python 3.10, Scikit-learn, Pandas, NumPy, FastAPI, Uvico
 
 To run locally:
 
-```bash
+```
 git clone https://github.com/YOUR_USERNAME/mlops-churn-pipeline.git
 cd mlops-churn-pipeline
 conda create -n mlops-churn python=3.10
 conda activate mlops-churn
 pip install -r requirements.txt
 uvicorn api.main:app --reload
+```
 Open http://localhost:8000/docs to view the interactive API documentation.
+
 To launch the Streamlit dashboard:
 
-bash
 Copy code
 streamlit run app.py
 Visit http://localhost:8501 to interact with the frontend.
 
 A live demo of the deployed API is available at https://mlops-churn-pipeline-production.up.railway.app/docs, and the Streamlit frontend can be run locally or deployed to Streamlit Cloud for demonstrations.
 
-Every push to main triggers GitHub Actions for automated linting, testing, and deployment; the pipeline verifies API health, validates the /predict route, and continuously deploys to Railway. You can display CI status with:
-
-
+Every push to main triggers GitHub Actions for automated linting, testing, and deployment; the pipeline verifies API health, validates the /predict route, and continuously deploys to Railway. 
 
 The repository layout is organized for clarity and quick navigation:
 
-bash
-Copy code
 ├── api/
 │   ├── main.py
 │   └── __init__.py
@@ -46,4 +43,6 @@ Copy code
 ├── requirements.txt
 ├── .github/workflows/deploy.yml
 └── README.md
+
+
 Built by @DrWesMilam as part of a professional MLOps portfolio demonstrating scalable, modular, and production-ready machine learning pipelines.
