@@ -33,9 +33,10 @@ A live demo of the deployed API can be found at:
 https://mlops-churn-pipeline-production.up.railway.app/docs  
 The frontend can be run locally or deployed to Streamlit Cloud for demonstration purposes.
 
-Every push to main triggers GitHub Actions for automated linting, testing, and deployment. The pipeline checks API health, validates the /predict route, and performs continuous deployment to Railway. You can include a badge in the README once the workflow is public:
+Every push to main triggers GitHub Actions for automated linting, testing, and deployment. The pipeline checks API health, validates the predict route, and performs continuous deployment to Railway. You can include a badge in the README once the workflow is public:
 
 ![CI](https://github.com/YOUR_USERNAME/mlops-churn-pipeline/actions/workflows/deploy.yml/badge.svg)
+
 
 The repository structure is as follows:
 
